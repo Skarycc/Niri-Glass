@@ -1,4 +1,4 @@
-<img width="512" height="512" alt="icon" src="https://github.com/user-attachments/assets/3d3feaf0-d516-42da-b554-2637d7839c9e" />
+<img width="128" height="128" alt="icon" src="https://github.com/user-attachments/assets/3d3feaf0-d516-42da-b554-2637d7839c9e" />
 
 # Niri-Glass - Simple App For Monitor And Display 
 
