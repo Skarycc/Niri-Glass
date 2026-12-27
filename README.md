@@ -17,4 +17,4 @@
 ### это приложение было проверенно и созданно на Cachy os (Arch Linux)
 <img width="1163" height="463" alt="изображение" src="https://github.com/user-attachments/assets/bf8af0ab-a0ad-43f2-ac59-1fccb9e56a6f" />
 
-# Следите За Новостями В моем ТЕЛЕГРАММ канале: @skarytgk <img width="388" height="338" alt="изображение" src="https://github.com/user-attachments/assets/e4478096-991f-484e-9f8c-76cc426a5781" />
+## Следите За Новостями В моем ТЕЛЕГРАММ канале: @skarytgk <img width="388" height="338" alt="изображение" src="https://github.com/user-attachments/assets/e4478096-991f-484e-9f8c-76cc426a5781" />
