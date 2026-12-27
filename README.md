@@ -1,8 +1,10 @@
+<div align="center">
+<h1>🖥️Niri-Glass🖥️</h1>
 
 
-# Niri-Glass - Simple App For Monitor And Display <img width="128" height="128" alt="icon" src="https://github.com/user-attachments/assets/3d3feaf0-d516-42da-b554-2637d7839c9e" /> 
+# Simple App For Monitor And Display
 
-## Niri-Glass - простое приложение для настройки монитора и дисплея ноутбука. если у вас трудности с kdl конфигом то тогда скачивайте наше приложение
+## RU: простое приложение для настройки монитора и дисплея ноутбука. если у вас трудности с kdl конфигом то тогда скачивайте наше приложение
 
 <img width="1920" height="1078" alt="изображение" src="https://github.com/user-attachments/assets/64cb5936-b8dc-491d-b1b4-51bf8b94c19f" />
 
